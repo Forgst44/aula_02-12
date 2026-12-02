@@ -1,0 +1,26 @@
+script linha 1: falta do "async" antes de function *
+
+script linha 2: "id" estava escrito incorretamente *
+
+script linha 2 : falta do fetch e await antes da url *
+
+sxript linha 10 : falta do await
+
+script erro na linha 6 : deve have uma let para a busca do id , exemplo: "let x = document.getElementById("id").value;"
+
+script linha 7: falta do "!" antes de "resposta" *
+
+script linha 7,9 : chaves não necessárias para o código *
+
+script linha 11: falta de "()" depois de "json" *
+
+script linha 12: titulo estava em portugues
+
+script linha 15: falta do "(error)" após o catch *
+
+script linha 16: inves de "," deveria ser "+" para adicionar a mensagem onde ao contrario de "console.error('Falha:', erro.message);" deveria estar "console.error('Falha:' + erro.message)" *
+
+
+
+HTML: falta da linkagem do script no html *
+
